@@ -1,4 +1,7 @@
-## Hi there 👋
+# 🚀 Tarun S| Full Stack Developer | AI & ML Engineer
+
+Building scalable web apps, intelligent ML systems, and real-world solutions.
+
 
 <!--
 **tarun2806/tarun2806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
