@@ -11,6 +11,28 @@ const developer = {
   mindset: "Build → Break → Learn → Improve"
 };
 
+
+## 🔭 Currently Building
+- 🔐 AI-powered Threat Detection System (Phishing + Malware + Network Anomaly)
+- 📊 ML Models with Explainability (SHAP, LIME)
+- 🌐 Full Stack Web Apps using MERN + Supabase
+- ⚙️ Automation tools using Python
+
+
+## 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+
+## 📊 GitHub Stats
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+
+
+
+
+
 <!--
 **tarun2806/tarun2806** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
